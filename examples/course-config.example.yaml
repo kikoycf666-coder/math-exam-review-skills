@@ -1,0 +1,30 @@
+# Entirely fictional example. Copy locally and replace with your own preferences.
+# Keep your filled copy outside a public repository or name it course.local.yaml.
+course:
+  title: "Sample ODE Course"
+  exam: "Practice Exam A"
+  scope_source: "Instructor scope note, supplied privately by the learner"
+
+preferences:
+  language: "English"
+  scalar_characteristic_root: "r"
+  matrix_eigenvalue: "lambda"
+  show_work: "all consequential steps"
+  pacing: "one topic at a time"
+  practice_answers: "after my attempt unless I ask for answers"
+
+materials:
+  - id: "N1"
+    kind: "synthetic notes"
+    location: "examples/sample-review.md, Source note"
+  - id: "A1"
+    kind: "synthetic marked attempt"
+    location: "examples/sample-review.md, Student attempt"
+
+topics:
+  - name: "Constant-coefficient linear ODEs"
+    evidence: ["N1", "A1"]
+    exam_scope: "illustrative only; no real exam claim"
+    readiness: "revisit"
+
+reserved_for_mock: []

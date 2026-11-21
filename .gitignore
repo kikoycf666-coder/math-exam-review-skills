@@ -1,0 +1,31 @@
+# Local course material and student records
+private/
+local/
+uploads/
+course-materials/
+student-work/
+notes/
+grades/
+*.local.yaml
+*.local.yml
+*.local.json
+
+# Common source documents and exports (public examples are text only)
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.heic
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.zip
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
