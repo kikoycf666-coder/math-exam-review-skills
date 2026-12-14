@@ -1,6 +1,9 @@
-# Math Exam Review Skills
+<p align="right">
+  <a href="README.md"><img src="assets/language-en.svg" alt="English" height="28"></a>
+  <a href="README.zh-CN.md"><img src="assets/language-zh-active.svg" alt="简体中文" height="28"></a>
+</p>
 
-<a href="README.md"><img src="assets/language-en.svg" alt="English" height="32"></a> <a href="README.zh-CN.md"><img src="assets/language-zh.svg" alt="简体中文" height="32"></a>
+# Math Exam Review Skills
 
 把自己的数学课程资料和错题转成有重点的考前复习。主 Skill [`math-exam-review`](skills/math-exam-review/SKILL.md) 根据已确认的考试范围、学生的解题过程和反馈，整理复习地图、找出第一处错误，并训练识别变形题。可选的 [`lecture-tutor`](skills/lecture-tutor/SKILL.md) 则按照上传笔记的原有顺序，逐节解释推导。
 
@@ -31,4 +34,8 @@ Skill 会区分来源中明确写出的事实、依据材料作出的推测，�
 
 这两个模块由本地可访问的 review 与 tutor 原型整理而成。原型中的课程专属地图、个人符号偏好和课程题目都没有进入公开包。Tutor 保持独立，是因为逐页教学与按考试证据安排练习是不同的工作流程。
 
-在 fork、提交 issue、发起 PR 或发布资料前，请阅读[隐私与发布指南](docs/PRIVACY.md)。项目原创指令和合成示例采用 [MIT License](LICENSE)；这不代表任何第三方讲义、作业或试卷可以随之公开。
+在 fork、提交 issue、发起 PR 或发布资料前，请阅读[隐私与发布指南](docs/PRIVACY.md)。
+
+## 许可证
+
+项目原创指令和合成示例采用 [MIT License](LICENSE)；这不代表任何第三方讲义、作业或试卷可以随之公开。

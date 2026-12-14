@@ -1,6 +1,9 @@
-# Math Exam Review Skills
+<p align="right">
+  <a href="README.md"><img src="assets/language-en-active.svg" alt="English" height="28"></a>
+  <a href="README.zh-CN.md"><img src="assets/language-zh.svg" alt="简体中文" height="28"></a>
+</p>
 
-<a href="README.md"><img src="assets/language-en.svg" alt="English" height="32"></a> <a href="README.zh-CN.md"><img src="assets/language-zh.svg" alt="Simplified Chinese" height="32"></a>
+# Math Exam Review Skills
 
 Turn your own math course materials and mistakes into a focused exam review. The primary `math-exam-review` skill maps verified coverage, diagnoses the first error in student work, and trains recognition of new problem forms. The optional `lecture-tutor` skill explains uploaded notes in their original order, one section at a time.
 
